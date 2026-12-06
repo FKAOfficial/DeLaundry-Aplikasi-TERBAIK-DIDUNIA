@@ -1,0 +1,15 @@
+Nama Aplikasi: 
+Nama Kelompok: aKU TeRBaIK oRAnG dIDuNIa
+Anggota:
+   - 
+   - Fairuz Khalil Azmi
+   - 
+
+Program Utama
+I.S.:
+F.S.:
+
+Kamus Data
+
+Algoritma 
+    Begin
