@@ -1,9 +1,9 @@
 Nama Aplikasi: 
 Nama Kelompok: aKU TeRBaIK oRAnG dIDuNIa
 Anggota:
-   - 
+   - Adika Ramadhan Putra
    - Fairuz Khalil Azmi
-   - 
+   - Naufal Luthfi Abdillah
 
 Program Utama
 I.S.:
